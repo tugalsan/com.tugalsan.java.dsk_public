@@ -1,0 +1,2 @@
+del file_signed.pdf
+java -jar target\com.tugalsan.dsk.pdf.sign-1.0-SNAPSHOT-jar-with-dependencies.jar file.pdf -kst PKCS12 -ksf C:\dat\ssl\tomcat.p12 -ksp pWjXvhjhYpzPVeu33ZtIBgDkfq2hZa71 --contact Tu\u011Falsan_Karabacak --reason \u00C7\u0131k\u0131\u015F_Kontrol_Raporu --tsa-server-url https://freetsa.org/tsr

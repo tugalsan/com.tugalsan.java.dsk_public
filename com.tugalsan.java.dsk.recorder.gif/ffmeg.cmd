@@ -1,0 +1,1 @@
+ffmpeg -f gif -i a.gif outfile.mp4
